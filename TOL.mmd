@@ -1,0 +1,45 @@
+graph TD
+  Life[Life]
+  Life --> Bacteria[Bacteria]
+  Life --> Archaea[Archaea]
+  Life --> Eukaryota[Eukaryota]
+
+  Bacteria --> Proteobacteria[Proteobacteria]
+  Bacteria --> Cyanobacteria[Cyanobacteria]
+  Bacteria --> Firmicutes[Firmicutes]
+
+  Archaea --> Euryarchaeota[Euryarchaeota]
+  Archaea --> Crenarchaeota[Crenarchaeota]
+
+  Eukaryota --> Protists[Protists]
+  Eukaryota --> Plants[Plants]
+  Eukaryota --> Fungi[Fungi]
+  Eukaryota --> Animals[Animals]
+
+  Plants --> Mosses[Mosses]
+  Plants --> Ferns[Ferns]
+  Plants --> Gymnosperms[Gymnosperms]
+  Plants --> Angiosperms[Angiosperms]
+
+  Fungi --> Ascomycota[Ascomycota]
+  Fungi --> Basidiomycota[Basidiomycota]
+
+  Animals --> Invertebrates[Invertebrates]
+  Animals --> Vertebrates[Vertebrates]
+
+  Vertebrates --> Fish[Fish]
+  Vertebrates --> Amphibians[Amphibians]
+  Vertebrates --> Reptiles[Reptiles]
+  Vertebrates --> Birds[Birds]
+  Vertebrates --> Mammals[Mammals]
+
+  Mammals --> Primates[Primates]
+  Primates --> Humans[Homo sapiens]
+
+  classDef domainA fill:#fde0dd,stroke:#d00027;
+  classDef domainB fill:#e0f7fa,stroke:#00796b;
+  classDef domainC fill:#e8f5e9,stroke:#2e7d32;
+
+  class Bacteria domainA;
+  class Archaea domainB;
+  class Eukaryota domainC;
